@@ -1,0 +1,5 @@
+{
+  "name": "LinguaMatch - AI App Recommender",
+  "description": "An intelligent recommender system that finds the best English learning apps on the Google Play Store based on your personal learning style and goals.",
+  "requestFramePermissions": []
+}
